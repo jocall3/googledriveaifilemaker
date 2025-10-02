@@ -1,3 +1,6 @@
+// Copyright James Burvel O’Callaghan III
+// President Citibank Demo Business Inc.
+
 
 import { GoogleGenAI, Type, GenerateContentResponse } from "@google/genai";
 import { TEXT_MODEL, IMAGE_MODEL } from '../constants';
